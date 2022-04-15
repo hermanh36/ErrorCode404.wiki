@@ -26,7 +26,7 @@
 | author_id   | int       | indexed, not_null     |
 | title       | string    | not_null              |
 | body        | string    | not_null              |
-| likes       | int       | not_null              |
+| num_likes   | int       | not_null              |
 | created_at  | datetime  | not_null              |
 | updated_at  | datetime  | not_null              |
 
@@ -45,7 +45,7 @@
 | commenter_id | int       | indexed, not_null     |
 | post_id      | int       | indexed, not_null     |
 | body         | string    | not_null              |
-| likes        | int       | not_null              |
+| num_likes    | int       | not_null              |
 | created_at   | datetime  | not_null              |
 | updated_at   | datetime  | not_null              |
  * commenter_id refers to the user that created the comment
