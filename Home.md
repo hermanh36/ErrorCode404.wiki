@@ -4,4 +4,4 @@ Welcome to the ErrorCode404 wiki!
 
 * [MVP List](wiki/MVP_List)
 * [Database Schema](wiki/Schema)
-* [Sample States](wiki/Sample_States
+* [Sample States](wiki/Sample_States)
