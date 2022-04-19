@@ -18,7 +18,7 @@
  * has many comments
  * has many likes
 
-# Posts (Questions and Answers)
+# Question
 
 | column_name | date_type | details               |
 |-------------|-----------|-----------------------|
@@ -36,7 +36,28 @@
  * belongs_to: user
  * has_many: likes
  * has_many: comments
+ * has_many: answers
 
+# Answer
+
+| column_name | date_type | details               |
+|-------------|-----------|-----------------------|
+| id          | int       | primary_key, not_null |
+| question_id | int       | indexed, not_null     |
+| author_id   | int       | indexed, not_null     |
+| title       | string    | not_null              |
+| body        | string    | not_null              |
+| num_likes   | int       | not_null              |
+| created_at  | datetime  | not_null              |
+| updated_at  | datetime  | not_null              |
+
+ * author_id refers to the user that created the post
+ * author_id is indexed
+ * author_id, title, and body are required
+ * belongs_to: user
+ * belongs_to: question
+ * has_many: likes
+ * has_many: comments
 
 # Comments
 | column_name  | date_type | details               |
