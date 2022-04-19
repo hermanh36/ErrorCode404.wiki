@@ -13,10 +13,21 @@
 
         }
 
-        posts: {
-            2: {
+        questions:{
+          2: {
                 id: 4
                 authorId: 5
+                title: Test Post Title
+                body: Test post body.
+                numLikes: 4
+            }
+        }
+
+        answers: {
+            7: {
+                id: 5
+                authorId: 8
+                questionId: 2
                 title: Test Post Title
                 body: Test post body.
                 numLikes: 4
