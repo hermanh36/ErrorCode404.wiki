@@ -1,6 +1,6 @@
 # Backend Routes
 ## HTML
-* ```GET/``` - ``` StaticsPageController ```
+* ```GET/``` - ``` StaticsPageController#root ```
 ## API Endpoints
 ### ```Users```
 * ```GET/api/users``` - Returns all users of the site. Can be filtered using search function
