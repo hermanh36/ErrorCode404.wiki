@@ -1,5 +1,5 @@
    # 1. Deploy to Heroku (0.5 days)
-   * upload both front end and backend files to Heroku for others to access
+   * Upload both front end and backend files to Heroku for others to access
    # 2. Account Creation, Login, Logout (2 days)
    * Users can create an account to log into the site 
    * Users can login the site with with their credentials and have an authentication key
