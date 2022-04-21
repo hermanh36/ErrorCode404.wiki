@@ -3,7 +3,7 @@ Welcome to the ErrorCode404 wiki!
 
 # ErrorCode404 Design Documents
 
-[ErrorCode404 Live](https://google.com)
+[ErrorCode404 Live](placeholder)
 
 * [MVP List](wiki/MVP-List)
 * [Database Schema](wiki/Schema)
