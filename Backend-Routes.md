@@ -6,12 +6,18 @@
 * ```GET/api/users``` - Returns all users of the site. Can be filtered using search function
 * ```GET/api/users/:id``` - Shows the information of the specific user that matches the id 
 * ```POST/api/users``` - User Sign Up Page
-### ```Posts```
-* ```GET/api/posts``` - returns all posts (subject to change)
-* ```GET/api/posts/:id``` - returns the specific post with that id
-* ```POST/api/posts``` - create a new post
-* ```PATCH/api/posts/:id``` - edit a post
-* ```DELETE/api/posts/:id``` - delete a post
+### ```Questions```
+* ```GET/api/questions``` - returns all questions
+* ```GET/api/questions/:id``` - returns the specific question with that id
+* ```POST/api/questions``` - create a new question
+* ```PATCH/api/questions/:id``` - edit a question
+* ```DELETE/api/questions/:id``` - delete a question
+### ```Answers```
+* ```GET/api/answers``` - returns all answers
+* ```GET/api/answers/:id``` - returns the specific answer with that id
+* ```POST/api/answers``` - create a new answer
+* ```PATCH/api/answers/:id``` - edit an answer
+* ```DELETE/api/answers/:id``` - delete an answer
 ### ```Comments```
 * ```GET/api/comments``` - returns all comments to a specific post
 * ```GET/api/comments/:id``` - returns a specific comments under a specified post
