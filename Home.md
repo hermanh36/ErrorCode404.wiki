@@ -5,4 +5,5 @@ Welcome to the ErrorCode404 wiki!
 * [MVP List](wiki/MVP-List)
 * [Database Schema](wiki/Schema)
 * [Sample States](wiki/Sample-States)
+* [Frontend Routes and Components](wiki/Frontend-Routes-and-Components)
 * [Backend Routes](wiki/Backend-Routes)
