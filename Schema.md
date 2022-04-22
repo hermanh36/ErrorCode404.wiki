@@ -82,8 +82,8 @@
 |-------------|-----------|-------------------------------|
 |`id`          | int       | primary_key, not_null         |
 |`liker_id`    | int       | unique, indexed, not_null     |
-|`post_id`     | string    | unique, indexed, not_null     |
-|`comment_id`  | string    | unique, indexed, not_null     |
+|`post_id`     | int    | unique, indexed, not_null     |
+|`comment_id`  | int    | unique, indexed, not_null     |
 |`created_at`  | datetime  | not_null                      |
 |`updated_at`  | datetime  | not_null                      |
  * liker_id refers to the user that liked a post or comment
