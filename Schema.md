@@ -1,4 +1,4 @@
-# Users
+# `users`
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
 |`id`            | int       | primary key, not_null     |
@@ -18,7 +18,7 @@
  * has many comments
  * has many likes
 
-# Question
+# `question`
 
 | column_name | date_type | details               |
 |-------------|-----------|-----------------------|
@@ -38,7 +38,7 @@
  * has_many: comments
  * has_many: answers
 
-# Answer
+# `answers`
 
 | column_name | date_type | details               |
 |-------------|-----------|-----------------------|
@@ -59,7 +59,7 @@
  * has_many: likes
  * has_many: comments
 
-# Comments
+# `comments`
 | column_name  | date_type | details               |
 |--------------|-----------|-----------------------|
 |`id`           | int       | primary_key, not_null |
@@ -77,7 +77,7 @@
  * has_many: likes
 
 
-# Likes
+# `likes`
 | column_name | date_type | details                       |
 |-------------|-----------|-------------------------------|
 |`id`          | int       | primary_key, not_null         |
