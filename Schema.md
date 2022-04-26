@@ -6,13 +6,10 @@
 |`username`       | string    | unique, indexed, not_null |
 |`password_digest` | string    | not_null                  |
 |`session_token`   | string    | indexed, unique, not_null |
-|`first_name`      | string    | not_null                  |
-|`last_name`       | string    | not_null                  |
 |`created_at`      | datetime  | not_null                  |
 |`updated_at`      | datetime  | not_null                  |
 
  * username and email are indexed, unique: true
- * first_name and last_name are required
  * session_token is indexed, unique: true
  * has many posts
  * has many comments
