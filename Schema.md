@@ -42,7 +42,6 @@
 |`id`          | int       | primary_key, not_null |
 |`question_id` | int       | indexed, not_null     |
 |`author_id`   | int       | indexed, not_null     |
-|`title`       | string    | not_null              |
 |`body`        | text.     | not_null              |
 |`num_likes`   | int       | not_null              |
 |`created_at`  | datetime  | not_null              |
